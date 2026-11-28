@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/devyansh770-hue/leetcode-solution/tree/master/0904-fruit-into-baskets) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/devyansh770-hue/leetcode-solution/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1480-running-sum-of-1d-array](https://github.com/devyansh770-hue/leetcode-solution/tree/master/1480-running-sum-of-1d-array) |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/devyansh770-hue/leetcode-solution/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Binary Search
 |  |
 | ------- |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/devyansh770-hue/leetcode-solution/tree/master/0242-valid-anagram) |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/devyansh770-hue/leetcode-solution/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Counting
 |  |
 | ------- |
@@ -83,4 +85,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/devyansh770-hue/leetcode-solution/tree/master/0387-first-unique-character-in-a-string) |
+## Greedy
+|  |
+| ------- |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/devyansh770-hue/leetcode-solution/tree/master/2567-minimum-score-by-changing-two-elements) |
 <!---LeetCode Topics End-->
