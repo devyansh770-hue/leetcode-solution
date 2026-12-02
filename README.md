@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/devyansh770-hue/leetcode-solution/tree/master/0009-palindrome-number) |
 | [0062-unique-paths](https://github.com/devyansh770-hue/leetcode-solution/tree/master/0062-unique-paths) |
 | [0509-fibonacci-number](https://github.com/devyansh770-hue/leetcode-solution/tree/master/0509-fibonacci-number) |
+| [2578-split-with-minimum-sum](https://github.com/devyansh770-hue/leetcode-solution/tree/master/2578-split-with-minimum-sum) |
 ## Hash Table
 |  |
 | ------- |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0242-valid-anagram](https://github.com/devyansh770-hue/leetcode-solution/tree/master/0242-valid-anagram) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/devyansh770-hue/leetcode-solution/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2578-split-with-minimum-sum](https://github.com/devyansh770-hue/leetcode-solution/tree/master/2578-split-with-minimum-sum) |
 ## Counting
 |  |
 | ------- |
@@ -94,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/devyansh770-hue/leetcode-solution/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2578-split-with-minimum-sum](https://github.com/devyansh770-hue/leetcode-solution/tree/master/2578-split-with-minimum-sum) |
 ## Two Pointers
 |  |
 | ------- |
